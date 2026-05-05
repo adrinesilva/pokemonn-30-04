@@ -1,39 +1,46 @@
-body{
+* 
+{
+    margin: 0;
+    padding: 0;
+   
+}
+
+body {
     font-family: Arial, sans-serif;
-    background-color: rgb(243, 243, 243);
+    background-color : #ffffff;
     display: flex;
     justify-content: center;
-    padding: 40px 20px ;
+    padding: 40px 20px;
 }
-.container{
-    background-color: rgb(209, 201, 201);
-    border-radius: 12px;
-    padding: 30px;
-    width: 100%;
-    max-width: 400px;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(rgb(0, 0, 0),);
+
+.container {
+    background-color:rgb(255, 255, 255) ;
+   padding: 100px;
+   width: 30%;
+   text-align: center;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 1);
 }
 
 input{
-    width: 70%;
-    padding: 8px 12px;
-    border: 1px solid #ccc
-    border-radius: 6px;
-    font-size: 14 px;
+width: 70%;
+padding: 8px 12px;
+border: 1px solid #ccc;
+border-radius: 6%;
+font-size: 14px;
 }
-button{
+
+button {
     padding: 8px 16px;
     background-color: #dc3545;
     color: white;
     border: none;
-    border-radius: 6px ;
-    cursor: pointer,
+    border-radius: 6px;
+    cursor: pointer;
     font-size: 14px;
     margin-left: 6px;
 }
 
-button:hover{
+button:hover {
     background-color: #b02a37;
 }
 
@@ -44,12 +51,14 @@ img{
 
 #msgErro{
     background-color: #fff3cd;
-    border: 1px solid #ffc107
+    border: 1px solid #ffc107;
     border-radius: 6px;
     padding: 10px;
     margin-top: 16px;
     color: #856404;
+    display: none;
 }
-.escomndido{
+
+.escondido{
     display: none;
 }

@@ -1,33 +1,34 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="PT-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Busca de Pokémon</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemón</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
 </head>
 <body>
-
+    
     <div class="container">
             <h2>Busca de Pokémon</h2>
-            
-            <input type="texto" placeholder="Digite o nome do Pokémon">
-            
-            <button>Pesquisar</button>
-        </div>
-        <div class="resultado">
-        <img id="PokeImg" src="" alt="imagem do pokemon">
-        <h3 id="pokeNome"></h3>
-        <p> <strong>ID:</strong><span id="pokeID"><span><p>
-        <p> <strong>Altura:</strong><span id="pokeID"><span><p></p>
-        <p> <strong>Peso:</strong><span id="pokeID"><span><p></p>
-        <p> <strong>Tipo:</strong><span id="pokeID"><span><p></p>
-        <div id="msgErro" class="escondido">
-          Pokemón não encontrado. Tente novamente!
-        </div>
+            <input type="text" id="campoBuscar" placeholder="Digite o nome do Pokémon...">
+            <button id="btnBuscar">Pesquisar</button>
+            <div id="resultado" class="escondido">
+             <img id="PokeImg" src="" alt="imagem do pokemon">   
+             <h3 id="pokeNome"></h3>
+             <p><strong>ID:</strong> <span id="pokeID"></span></p>
+               <p><strong>Altura:</strong> <span id="pokeAltura"></span></p>
+                 <p><strong>Peso:</strong> <span id="pokePeso"></span></p>
+                   <p><strong>Tipo:</strong> <span id="pokeTipo"></span></p>
+            </div>
+            <div id="msgErro" class="escondido">
+                 Pokemon não encontrado, tente novamente!
+            </div>
+           
+        <div>
 
         </div>
 
-    </div>
-    </div>
 </body>
 </html>
